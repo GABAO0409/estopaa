@@ -1,0 +1,235 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Fontes e cores */
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  /* Header */
+  header {
+    background: #3a3a3a;
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  header h1 {
+    font-size: 28px;
+  }
+  
+  .logo {
+    color: white;
+    text-decoration: none;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  
+  nav ul li a:hover,
+  nav ul li a:focus {
+    color: #f39c12;
+    outline: none;
+  }
+  
+  /* Banner */
+  .banner {
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+      url('estopa-mecanica-banner.png') center center/cover no-repeat;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+  }
+  
+  .banner h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+  }
+  
+  .banner p {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+  
+  /* Botão */
+  .btn {
+    background: #f39c12;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: inline-block;
+  }
+  
+  .btn:hover,
+  .btn:focus {
+    background: #d27805;
+    outline: none;
+  }
+  
+  /* Sections */
+  section {
+    padding: 60px 0;
+  }
+  
+  section#sobre p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    color: #555;
+  }
+  
+  /* Produtos */
+  .produtos-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .produto {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 69, 218, 0.08);
+    padding: 20px;
+    text-align: center;
+    max-width: 300px;
+    transition: transform 0.3s ease;
+  }
+  
+  .produto:hover,
+  .produto:focus-within {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+  }
+  
+  .produto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+  }
+  
+  .produto h3 {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #222;
+  }
+  
+  .produto p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+  
+  .preco {
+    font-weight: bold;
+    font-size: 18px;
+    color: #27ae60;
+  }
+  
+  /* Formulário */
+  form input,
+  form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+    resize: vertical;
+  }
+  
+  form textarea {
+    height: 120px;
+  }
+  
+  /* Footer */
+  footer {
+    background: #3a3a3a;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+  }
+  
+  /* WhatsApp fixo */
+  .whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 26px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .whatsapp:hover,
+  .whatsapp:focus {
+    transform: scale(1.1);
+    outline: none;
+  }
+  
+  /* Responsivo */
+  @media (max-width: 768px) {
+    nav ul {
+      gap: 15px;
+    }
+  
+    .banner h2 {
+      font-size: 28px;
+    }
+  
+    .banner p {
+      font-size: 16px;
+    }
+  
+    .produtos-grid {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  
